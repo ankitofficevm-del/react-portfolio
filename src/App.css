@@ -3000,3 +3000,108 @@
   background: #fff;
   border-color: var(--line, rgba(20,20,40,.14));
 }
+
+
+/* Desktop Navbar */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  color: var(--orange);
+  border-color: var(--orange);
+  transform: rotate(15deg);
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Mobile Navbar */
+@media (max-width: 768px) {
+
+  .nav-shell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 72px;
+  }
+
+  .brand {
+    margin-right: auto;
+  }
+
+  .nav-links {
+    display: none !important;
+  }
+
+  .theme-toggle {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+  }
+
+  .mobile-nav {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 12px 22px 24px;
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+  }
+
+  .mobile-nav > a:not(.mobile-nav-cta) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 0;
+    color: var(--text);
+    text-decoration: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mobile-nav > a span {
+    color: var(--orange);
+    font-size: 12px;
+  }
+
+  .mobile-nav-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 14px 20px;
+    background: var(--orange);
+    color: #fff;
+    border-radius: 10px;
+    text-decoration: none;
+  }
+}

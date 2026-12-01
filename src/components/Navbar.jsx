@@ -56,10 +56,11 @@ export default function Navbar() {
       className={`site-header ${scrolled ? "is-scrolled" : ""}`}
       initial={{ y: -80, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.65, ease: [0.22, 1, 0, 1] }}
     >
       <nav className="nav-shell container">
 
+        {/* Logo */}
         <a
           className="brand"
           href="#home"
@@ -76,6 +77,7 @@ export default function Navbar() {
           </span>
         </a>
 
+        {/* Desktop Navigation */}
         <div className="nav-links">
           {links.map((link, index) => (
             <motion.a
@@ -95,6 +97,7 @@ export default function Navbar() {
           </a>
         </div>
 
+        {/* Theme Toggle */}
         <button
           type="button"
           className="theme-toggle"
@@ -104,6 +107,7 @@ export default function Navbar() {
           {theme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
         </button>
 
+        {/* Mobile Menu Button */}
         <button
           type="button"
           className="menu-toggle"
@@ -116,6 +120,7 @@ export default function Navbar() {
 
       </nav>
 
+      {/* Mobile Navigation */}
       <AnimatePresence>
         {open && (
           <motion.div
