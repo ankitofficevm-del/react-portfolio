@@ -178,13 +178,13 @@ export default function About() {
               </a>
 
               <a
-                className="resume-link"
-                href="/resume.pdf"
-                download
-              >
-                <Download size={17} />
-                Download Resume
-              </a>
+  className="resume-link"
+  href={`${import.meta.env.BASE_URL}projects/resume.pdf`}
+  download="Ankit-Chauhan-Resume.pdf"
+>
+  <Download size={17} />
+  Download Resume
+</a>
             </div>
 
           </motion.div>
