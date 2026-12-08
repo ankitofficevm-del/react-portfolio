@@ -80,7 +80,7 @@ export default function Footer() {
 
             <div className="footer-socials">
               <a
-                href="https://www.linkedin.com/"
+                href="https://www.linkedin.com/in/ankit-chauhan-332aa6286"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
@@ -95,15 +95,6 @@ export default function Footer() {
                 aria-label="Instagram"
               >
                 <Instagram size={18} />
-              </a>
-
-              <a
-                href="https://github.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-              >
-                <Github size={18} />
               </a>
 
               <a
