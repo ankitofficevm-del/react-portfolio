@@ -160,7 +160,7 @@ ${form.message}`;
 
               <div className="social-links">
                 <a
-                  href="https://www.linkedin.com/"
+                  href="https://www.linkedin.com/in/ankit-chauhan-332aa6286"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn"
