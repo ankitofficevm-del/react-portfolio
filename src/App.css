@@ -3535,3 +3535,10 @@
     left: 10px;
   }
 }
+
+@media(min-width: 280px) and (max-width: 374px) {
+
+  .nav-shell {
+    gap: 0px;
+  }
+}
